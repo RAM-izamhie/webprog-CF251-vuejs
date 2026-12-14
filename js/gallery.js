@@ -9,14 +9,14 @@ createApp({
           title: "Gym Session",
           caption: "Mirror check & workout grind",
           alt: "Izamhie gym mirror selfie",
-          src: "images/gym.jfif"
+          src: "images/gym.jpg"
         },
         {
           id: 2,
           title: "Golden Hour Sunset",
           caption: "Peaceful view & warm sky",
           alt: "Izamhie at sunset overlook",
-          src: "images/sunset.jfif"
+          src: "images/sunset.jpg"
         }
       ],
       sparkles: [
