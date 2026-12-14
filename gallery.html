@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>v-for Directive Images — Iza (CF251)</title>
+  <link rel="stylesheet" href="css/profile.css" />
+  <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+</head>
+<body>
+  <div id="gallery-app" class="profile-bg">
+    <div class="glitter-layer" aria-hidden="true">
+      <span v-for="sparkle in sparkles" :key="sparkle.id" class="sparkle" :style="sparkle.style">✦</span>
+    </div>
+
+    <main class="gallery-container">
+      <div class="gallery-header">
+        <h1>Pink Aesthetic & Photo Gallery</h1>
+        <p>Rendered using Vue 3 <code>v-for</code> directive</p>
+      </div>
+
+      <div class="image-grid">
+        <article v-for="item in images" :key="item.id" class="photo-card">
+          <img :src="item.src" :alt="item.alt" class="photo-img" />
+          <div class="photo-caption">
+            <span class="photo-title">{{ item.title }}</span>
+            <span class="photo-note">{{ item.caption }}</span>
+          </div>
+        </article>
+      </div>
+
+      <div class="card-actions">
+        <a href="profile.html" class="back-link">← Back to Profile</a>
+        <a href="index.html" class="back-link secondary-link">Hello World</a>
+      </div>
+    </main>
+  </div>
+
+  <script src="js/gallery.js"></script>
+</body>
+</html>
