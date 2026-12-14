@@ -3,24 +3,48 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Hello World Vue</title>
+  <title>Hello World — Iza (CF251)</title>
+  <link rel="stylesheet" href="css/style.css" />
   <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
 </head>
 <body>
-  <div id="app">
-    <h1>{{ message }}</h1>
+  <div id="app" class="page-bg">
+    <div class="glitter-layer" aria-hidden="true">
+      <span v-for="sparkle in sparkles" :key="sparkle.id" class="sparkle" :style="sparkle.style">✦</span>
+    </div>
+
+    <main class="paper-card">
+      <div class="tape"></div>
+
+      <button type="button" class="hello-btn" @click="toggleGreeting">
+        {{ greetingShown ? "Hide Greeting ✨" : "Hello World" }}
+      </button>
+
+      <p v-if="greetingShown" class="greeting-msg">
+        Hi, I am Izamhie from CF251! ✨💖
+      </p>
+
+      <section class="info-sheet">
+        <div class="info-row">
+          <span class="label">Name</span>
+          <span class="value">Izamhie Bernil</span>
+        </div>
+        <div class="info-row">
+          <span class="label">Nickname</span>
+          <span class="value">Iza</span>
+        </div>
+        <div class="info-row">
+          <span class="label">Course</span>
+          <span class="value">BS IT</span>
+        </div>
+        <div class="info-row">
+          <span class="label">Section</span>
+          <span class="value">CF251</span>
+        </div>
+      </section>
+    </main>
   </div>
 
-  <script>
-    const { createApp } = Vue;
-
-    createApp({
-      data() {
-        return {
-          message: "Hello World!"
-        };
-      }
-    }).mount("#app");
-  </script>
+  <script src="js/app.js"></script>
 </body>
 </html>
