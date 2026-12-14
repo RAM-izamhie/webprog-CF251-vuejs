@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Izamhie R. Bernil — Personal Profile</title>
+  <link rel="stylesheet" href="css/profile.css" />
+  <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+</head>
+<body>
+  <div id="profile-app" class="profile-bg">
+    <div class="glitter-layer" aria-hidden="true">
+      <span v-for="sparkle in sparkles" :key="sparkle.id" class="sparkle" :style="sparkle.style">✦</span>
+    </div>
+
+    <main class="profile-card">
+      <div class="washi-tape"></div>
+
+      <header class="profile-header">
+        <div class="avatar-badge">🐱</div>
+        <h1 class="profile-name">{{ name }}</h1>
+        <p class="profile-sub">Nickname: <strong>{{ nickname }}</strong> • {{ course }} — {{ section }}</p>
+      </header>
+
+      <section class="profile-section">
+        <h2 class="section-title">About Me</h2>
+        <p class="about-text">{{ aboutText }}</p>
+      </section>
+
+      <section class="profile-section">
+        <h2 class="section-title">Interests & Focus</h2>
+        <div class="tag-list">
+          <span v-for="item in interests" :key="item" class="tag-pill">{{ item }}</span>
+        </div>
+      </section>
+
+      <div class="card-actions">
+        <a href="index.html" class="back-link">← Back to Hello World</a>
+      </div>
+    </main>
+  </div>
+
+  <script src="js/profile.js"></script>
+</body>
+</html>
